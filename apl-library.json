@@ -1,0 +1,20 @@
+{
+  "name": "hccinfhir",
+  "package": "hccinfhir",
+  "version": "1.0.0",
+  "title": "مكتبة hccinfhir للغة APL",
+  "description": "مكتبة hccinfhir للغة APL. كلمات عربية للغة APL تلف حزمة hccinfhir.",
+  "entry": "hccinfhir_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hccinfhir"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hccinfhir"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hccinfhir"
+}
